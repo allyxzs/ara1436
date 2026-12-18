@@ -1,0 +1,14 @@
+{
+  "objects": [
+    {
+      "name": "stellar black hole",
+      "mass_solar": 10,
+      "distance_rs": 3
+    },
+    {
+      "name": "Sagittarius A*",
+      "mass_solar": 4300000,
+      "distance_rs": 10
+    }
+  ]
+}
